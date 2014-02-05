@@ -31,6 +31,6 @@ Mutable namespaces present a number of significant problems:
  - **Tools are hard to get right**: Code analysis / compilers / other code-aware tools are very hard to get right, because they can assume very little about the *state of namespaces*. Namespaces can be mutated arbitrarily, with no transactional protection.
  - **Circular dependencies** are very tricky in Clojure, in a large part because namespaces are constructed in an incremental, imperative style. Other languages which take a declarative approach to code can handle circular dependencies just fine (even Java!).
 
-Some inspiration
+### Further reading / Some inspiration
 
  - Expansion Passing style - http://cs.au.dk/~hosc/local/LaSC-1-1-pp53-75.pdf
