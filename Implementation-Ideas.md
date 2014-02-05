@@ -19,6 +19,6 @@
  - Expressions have the following properties
    - A return type (can be `Any`)
    - A set of free variables
- - Expressions can be computed if and only if all free variables are provided
+ - Expressions can be computed if and only if all free variables are provided. One way of doing this is to compute an Expression within a sufficiently populated environment.
  - Expressions support a number of operations
    - Specialisation on the type of one or more free variables
