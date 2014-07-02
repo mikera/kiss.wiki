@@ -1,6 +1,6 @@
 ### Embedding / using Kiss
 
- - Kiss is designed to be **embedded** in the Clojure runtime environment. Clojure code will be fully usable from Kiss and vice versa. In the first instance, Kiss will just use all of clojure.core directly, in addition to takinmg advantage of Clojure data structures, interfaces, abstractions etc.
+ - Kiss is designed to be **embedded** in the Clojure runtime environment. Clojure code will be fully usable from Kiss and vice versa. In the first instance, Kiss will just use all of clojure.core directly, in addition to taking advantage of Clojure data structures, interfaces, abstractions etc.
  - There will be a `kiss` macro to execute Kiss code easily within Clojure source. This will probably be the normal way of using Kiss
 
 ### Environments
