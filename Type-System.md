@@ -6,5 +6,6 @@ Kiss provides an implementation of an abstract type system with the following ke
  - Support static compilation of code down to the most efficient host types
  - Support compile-time type checking and type-directed code optimisation
  - Support for advanced types 
-  - Union types, 
-  -dependent types 
+  - Union types
+  - Intersection types
+  - Dependent types 
