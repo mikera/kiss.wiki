@@ -27,7 +27,7 @@ So why are namespaces mutable? Do they need to be, or is this just an accident o
 
 Mutable namespaces present a number of significant problems:
 
- - **Performance** is impacted by the fact that every single Clojure function call has to go through dynamic var lookups, just in case the var has changed. 99.99999% of the type this isn't true, but it's still a significant cost that you pay on *every function call in Clojure*
+ - **Performance** is impacted by the fact that every single Clojure function call has to go through dynamic var lookups, just in case the var has changed. 99.99999% of the time this isn't true, but it's still a significant cost that you pay on *every function call in Clojure*
  - **Tools are hard to get right**: Code analysis / compilers / other code-aware tools are very hard to get right, because they can assume very little about the *state of namespaces*. Namespaces can be mutated arbitrarily, with no transactional protection.
  - **Circular dependencies** are very tricky in Clojure, in a large part because namespaces are constructed in an incremental, imperative style. Other languages which take a declarative approach to code can handle circular dependencies just fine (even Java!).
 
